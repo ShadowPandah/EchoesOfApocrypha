@@ -1,0 +1,13 @@
+{
+  "Nickname": "Echoes of Apocrypha",
+  "Visibility": "Exclude",
+  "OneLineDescription": "Remove one invalid sound reference from an Apocrypha weather.",
+  "LongDescription": "AI-generated compatibility patcher for Skyrim Special Edition. Remove one invalid sound reference from an Apocrypha weather. See the README for required sources and conflict handling.",
+  "TargetedReleases": [
+    "SkyrimSE"
+  ],
+  "RequiredMods": [
+    "Dragonborn.esm",
+    "Unofficial Skyrim Special Edition Patch.esp"
+  ]
+}
